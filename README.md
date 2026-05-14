@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Dev-Sheikh-551
+- 👋 Hi, I’m Sheikh
 - 👀 I’m interested in frontend web development
 - 🌱 I’m currently learning javasScript,typeScript,react router,tailwindCSS,HTML,CSS and React
 - 💞️ I’m looking to collaborate on ...
