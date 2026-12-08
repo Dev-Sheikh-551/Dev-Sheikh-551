@@ -1,12 +1,10 @@
-- 👋 Hi, I’m Sheikh
-- 👀 I’m interested in frontend web development
-- 🌱 I’m currently learning javasScript,typeScript,react router,tailwindCSS,HTML,CSS and React
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me: sheikhtijantouray551@gmail.com
-- 😄 Pronouns: He,Him
-- ⚡ Fun fact about me: enthusiastic
+- 👋 Hi, I'm Sheikh Tijan Touray
+- 💻 I'm a developer passionate about building responsive and user-friendly web applications.
+- 🌱 Currently growing my skills in JavaScript, TypeScript, React, Next.js, and full-stack development.
+- 🛠️ I enjoy building projects, exploring new technologies, and improving my problem-solving skills.
+- 🤝 Open to collaborating on interesting web development projects.
+- 📫 Reach me at: sheikhtijantouray551@gmail.com
+- 😄 Pronouns: He/Him
+- ⚡ Fun fact: I enjoy bodybuilding as much as I enjoy coding.
 
-<!---
-Dev-Sheikh-551/Dev-Sheikh-551 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- 🚀 Always learning, building, and getting better one project at a time.
